@@ -153,8 +153,8 @@ def try_create_real_archive(
 
     Требует установленных rar и rar2john в PATH.
     """
-    RAR_EXE = Path(r"C:\Program Files\WinRAR\Rar.exe")
-    RAR2JOHN_EXE = Path(r"C:\Program Files\john\run\john-1.9.0-jumbo-1-win64\run\rar2john.exe")
+    RAR_EXE = Path(r"C:\Program Files\WinRAR\Rar.exe") #Заменить на свой адрес 
+    RAR2JOHN_EXE = Path(r"C:\Program Files\john\run\john-1.9.0-jumbo-1-win64\run\rar2john.exe")#Заменить на свой адрес
 
     rar = str(RAR_EXE) if RAR_EXE.is_file() else None
     rar2john = str(RAR2JOHN_EXE) if RAR2JOHN_EXE.is_file() else None
